@@ -2,6 +2,7 @@ import { animate } from "animejs";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { DESKTOP_FPS } from "../lib/anim";
 import { sfx } from "../lib/sfx";
+import { ZONE_CITY } from "../lib/zone";
 import { FILE_NO } from "../data/profile";
 import { NOTE_PREVIEW } from "./CoworkerNote";
 
@@ -48,7 +49,7 @@ export function HomeClock() {
   return (
     <div className="home-clock" aria-hidden="true">
       <p className="home-time tabular-nums">{hhmm(now)}</p>
-      <p className="home-date">{fullDate(now)} | LOS SANTOS</p>
+      <p className="home-date">{fullDate(now)} | {ZONE_CITY}</p>
     </div>
   );
 }

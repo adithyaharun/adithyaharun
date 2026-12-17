@@ -142,7 +142,7 @@ export function Dossier({ warm = false }: { warm?: boolean }) {
 
           <div className="mb-8">
             <header className="border-b-2 border-ink pb-3 text-center">
-              <p className="font-elite text-[13px] tracking-[0.12em] sm:text-base sm:tracking-[0.18em]">LOS SANTOS INTELLIGENCE BUREAU</p>
+              <p className="font-elite text-[13px] tracking-[0.12em] sm:text-base sm:tracking-[0.18em]">INTELLIGENCE BUREAU</p>
               <p className="text-[11px] tracking-widest text-ink/70 sm:text-xs">Directorate of Personnel Assessment</p>
               <p className="mt-2 font-elite text-sm text-stamp tracking-[0.2em] sm:text-base sm:tracking-[0.3em]">TOP SECRET // EYES ONLY</p>
               <p className="text-[11px] sm:text-xs">

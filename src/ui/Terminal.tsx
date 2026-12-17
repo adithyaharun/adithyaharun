@@ -13,6 +13,7 @@ import { prefs } from "../lib/prefs";
 import { DESKTOP_FPS } from "../lib/anim";
 import { sfx } from "../lib/sfx";
 import { MOBILE } from "../lib/viewport";
+import { TIME_ZONE } from "../lib/zone";
 import { YEAR } from "../lib/year";
 import { DiskFailScreen, LoadingScreen, LoginScreen } from "./BootScreens";
 import { CoworkerNote, type NoteKind } from "./CoworkerNote";
@@ -159,7 +160,7 @@ function Clock() {
   }, []);
   return (
     <span className="shrink-0 tabular-nums">
-      America/Los_Santos
+      {TIME_ZONE}
       <span className="hidden sm:inline"> | {now.toLocaleDateString("en-GB", { day: "2-digit", month: "short" }).toUpperCase()} {now.getFullYear()} {now.toLocaleTimeString("en-GB")}</span>
     </span>
   );
@@ -924,15 +925,15 @@ export function Terminal() {
                   <p>APRDTH-14 {MOBILE ? "SECURE MOBILE TERMINAL" : "SECURE TERMINAL"}</p>
                   <p>BIOS v1.07 | 640K OK</p>
                   <p className="mt-3">REGISTERED TO: AGENT A113 ████</p>
-                  <p>FIELD OFFICE: GROVE STREET, LOS SANTOS, SAN ANDREAS</p>
-                  <p className="mt-3 opacity-70">(C) {YEAR} LOS SANTOS INTELLIGENCE BUREAU</p>
+                  <p>FIELD OFFICE: ████</p>
+                  <p className="mt-3 opacity-70">(C) {YEAR} INTELLIGENCE BUREAU</p>
                 </Dialog>
               )}
               {dialog === "aboutDoc" && (
                 <Dialog title="ABOUT DOC.EXE" onClose={() => setDialog(null)}>
                   <p>DOC.EXE WORD PROCESSOR v2.1</p>
                   <p>FOR APRDTH SECURE DESKTOP</p>
-                  <p className="mt-3 opacity-70">(C) {YEAR} LOS SANTOS INTELLIGENCE BUREAU</p>
+                  <p className="mt-3 opacity-70">(C) {YEAR} INTELLIGENCE BUREAU</p>
                 </Dialog>
               )}
               {dialog === "keys" && (

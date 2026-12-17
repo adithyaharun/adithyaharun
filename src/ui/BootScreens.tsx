@@ -57,7 +57,7 @@ export function LoadingScreen({ onDone }: { onDone: () => void }) {
         <span className="xp-block" />
         <span className="xp-block" />
       </div>
-      <p className="absolute bottom-8 inset-x-0 text-lg opacity-60">(C) {YEAR} LOS SANTOS INTELLIGENCE BUREAU</p>
+      <p className="absolute bottom-8 inset-x-0 text-lg opacity-60">(C) {YEAR} INTELLIGENCE BUREAU</p>
     </div>
   );
 }

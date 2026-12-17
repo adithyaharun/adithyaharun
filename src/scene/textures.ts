@@ -1,6 +1,7 @@
 import { CanvasTexture, RepeatWrapping, SRGBColorSpace } from "three";
 import { FILE_NO } from "../data/profile";
 import { GLYPHS, SHORTCUT, type GlyphName } from "../ui/glyphs";
+import { TIME_ZONE } from "../lib/zone";
 
 function canvas(w: number, h: number) {
   const c = document.createElement("canvas");
@@ -98,7 +99,7 @@ export function reportTexture(photo: HTMLImageElement) {
   ctx.fillStyle = "#1c1814";
   ctx.font = "22px 'Special Elite'";
   ctx.textAlign = "center";
-  ctx.fillText("LOS SANTOS INTELLIGENCE BUREAU", W / 2, 70);
+  ctx.fillText("INTELLIGENCE BUREAU", W / 2, 70);
   ctx.font = "16px 'Courier Prime'";
   ctx.fillText(`FILE NO. ${FILE_NO}  |  TOP SECRET // EYES ONLY`, W / 2, 98);
   ctx.fillRect(60, 116, W - 120, 2);
@@ -329,7 +330,7 @@ export function desktopScreenTexture({ time, large }: DesktopState) {
     text(label, mx, 27, label.startsWith("◆") ? 0.85 : 1);
     mx += ctx.measureText(label).width / k + (label.startsWith("◆") ? 26 : 16);
   }
-  const right = `< DESK   America/Los_Santos ${time}`;
+  const right = `< DESK   ${TIME_ZONE} ${time}`;
   text(right, 1280 - 14 - ctx.measureText(right).width / k, 27);
 
   const iconH = large ? 72 : 48;
