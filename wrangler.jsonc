@@ -1,0 +1,10 @@
+{
+    "name": "adithyaharun",
+    "compatibility_date": "2025-08-11",
+    "build": {
+        "command": "npm run build"
+    },
+    "assets": {
+        "directory": "./dist"
+    }
+}
